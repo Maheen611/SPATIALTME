@@ -2,7 +2,7 @@
 
 A spatial transcriptomics research prototype for exploring breast-cancer tissue microenvironments using 10x Genomics Visium data.
 
-![SpatialTME AI dashboard](assets/interactive-dashboard.webp)
+![SpatialTME AI dashboard](interactive-dashboard.webp)
 
 **Project preview:** The dashboard brings together model settings, pipeline status, spatial-region visualization, summary metrics, and marker-gene panels.
 
@@ -35,12 +35,17 @@ The supplied script contains two related workflows:
 ## Repository contents
 
 ```text
-SpatialTME_GitHub_Package/
-├── spatialtme_ai_breast_cancer.py   # Original uploaded source; unchanged
-├── README.md                        # Project overview, setup, workflow, and figures
-├── requirements.txt                 # Python package dependencies
-├── .gitignore                       # Ignores generated data and local artifacts
-└── assets/                          # Exported figures and dashboard screenshot
+SPATIALTME/
+├── spatialtme_ai_breast_cancer.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── interactive-dashboard.webp
+├── quality-control-histograms.webp
+├── quality-control-violin-plots.webp
+├── spatial-neighbourhoods.webp
+├── predicted-tissue-regions.webp
+└── tissue-map.webp
 ```
 
 ## Dataset
@@ -72,46 +77,45 @@ The script itself has **not been edited** as part of this repository package. It
 
 The dependencies used or imported by the supplied source are listed in `requirements.txt`. Google Colab provides the `google.colab` module; it is not a normal pip dependency for local Python environments.
 
-
 ## Visualization gallery
 
-The following figures and dashboard screenshots were exported from the project's Google Colab run and are included in `assets/`.
+The following figures and dashboard screenshots were exported from the project's Google Colab run.
 
 ### 1. Quality-control histograms
 
 Distributions of total gene counts and the number of genes detected per spatial spot.
 
-![Quality-control histograms](assets/quality-control-histograms.webp)
+![Quality-control histograms](quality-control-histograms.webp)
 
 ### 2. Spatial distribution of breast-cancer neighbourhoods
 
 Spatial map showing the distribution of the five predicted clusters across the Visium tissue section.
 
-![Spatial distribution of breast-cancer neighbourhoods](assets/spatial-neighbourhoods.webp)
+![Spatial distribution of breast-cancer neighbourhoods](spatial-neighbourhoods.webp)
 
 ### 3. Predicted tissue regions
 
 Tissue image overlaid with the predicted spatial cluster labels.
 
-![Predicted tissue regions](assets/predicted-tissue-regions.webp)
+![Predicted tissue regions](predicted-tissue-regions.webp)
 
 ### 4. Quality-control violin plots
 
 Violin plots showing the distributions of total counts and detected genes across spots.
 
-![Quality-control violin plots](assets/quality-control-violin-plots.webp)
+![Quality-control violin plots](quality-control-violin-plots.webp)
 
 ### 5. Visium tissue map
 
 Tissue image with spatial spots displayed across the sample.
 
-![Visium tissue map](assets/tissue-map.webp)
+![Visium tissue map](tissue-map.webp)
 
 ### 6. Interactive SpatialTME AI dashboard
 
 Dashboard screenshot showing model settings, pipeline status, spatial map, summary metrics, and marker-gene panels.
 
-![SpatialTME AI interactive dashboard](assets/interactive-dashboard.webp)
+![SpatialTME AI interactive dashboard](interactive-dashboard.webp)
 
 The screenshots document visual outputs from the supplied run. They are included as project illustrations; they do not independently establish clinical validity or diagnostic performance.
 
